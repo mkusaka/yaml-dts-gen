@@ -6,13 +6,13 @@
   "author": "mkusaka <hinoshita1992@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.3",
     "ts-morph": "^28.0.0"
   },
   "devDependencies": {
     "@types/js-yaml": "4.0.9",
     "@types/node": "24.13.2",
-    "ts-node": "10.7.0",
+    "ts-node": "10.9.2",
     "typescript": "6.0.3"
   },
   "peerDependencies": {
@@ -38,5 +38,5 @@
     "yaml",
     "yml"
   ],
-  "packageManager": "pnpm@11.8.0"
+  "packageManager": "pnpm@11.29.1"
 }
